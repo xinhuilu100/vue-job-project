@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>点赞样式</title>
+    <style>
+        .message_sup {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .support {
+            cursor: pointer;
+            display: flex;
+            align-items: flex-start;
+            height: 22px;
+            overflow: hidden;
+            margin: 10px;
+        }
+
+        .support span {
+            margin-left: 5px;
+        }
+
+        .supportActived img {
+            position: relative;
+            top: -25px;
+        }
+    </style>
+</head>
+<body> 
+    <div class="message_sup">
+        <small>2020年6月5日</small>
+        <div class="support"> <!-- supportActived样式表示激活 -->
+            <img src="support.png" alt="">
+            <span>108</span>
+        </div>
+    </div>
+</body>
+
+</html>
